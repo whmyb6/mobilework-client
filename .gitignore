@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 构建产物（exe 通过 GitHub Release 发布，不入库）
+build/
+dist/
+*.spec
+
+# 运行时数据（数据库/日志/锁文件/备份——状态延续的关键，但属于用户数据不入库）
+data/
+*.db
+*.db.bak*
+*.log
+
+# 图标源 PNG 预览
+app_icon_preview.png
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 测试临时
+tests/tmp/
+
+# MCP 浏览器页面快照（临时调试产物）
+.playwright-mcp/

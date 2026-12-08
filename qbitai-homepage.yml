@@ -1,0 +1,373 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - navigation [ref=e5]:
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - link "首页" [ref=e9] [cursor=pointer]:
+              - /url: http://www.qbitai.com/
+          - listitem [ref=e10]:
+            - link "资讯" [ref=e11] [cursor=pointer]:
+              - /url: https://www.qbitai.com/category/%e8%b5%84%e8%ae%af
+          - listitem [ref=e12]:
+            - link "智能车" [ref=e13] [cursor=pointer]:
+              - /url: https://www.qbitai.com/category/auto
+          - listitem [ref=e14]:
+            - link "智库" [ref=e15] [cursor=pointer]:
+              - /url: https://www.qbitai.com/category/zhiku
+          - listitem [ref=e16]:
+            - link "活动" [ref=e17] [cursor=pointer]:
+              - /url: https://www.qbitai.com/category/huodong
+          - listitem [ref=e18]:
+            - link "MEET大会" [ref=e19] [cursor=pointer]:
+              - /url: https://www.qbitai.com/meet/meet2026/
+          - listitem [ref=e20]:
+            - link "AIGC" [ref=e21] [cursor=pointer]:
+              - /url: https://www.qbitai.com/meet/aigc2026/
+      - link [ref=e23] [cursor=pointer]:
+        - /url: https://www.qbitai.com/
+      - generic [ref=e24]:
+        - link [ref=e26] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link [ref=e29] [cursor=pointer]:
+          - /url: https://weibo.com/qbitai?is_all=1
+  - generic [ref=e32]:
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - generic:
+          - link "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”":
+            - /url: https://www.qbitai.com/2026/11/513075.html
+            - generic:
+              - heading "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”" [level=3]
+        - generic:
+          - link "AI游戏狂飙后，我在武汉看到了游戏工业新的方向":
+            - /url: https://www.qbitai.com/2026/12/514008.html
+            - generic:
+              - heading "AI游戏狂飙后，我在武汉看到了游戏工业新的方向" [level=3]
+        - generic:
+          - link "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场":
+            - /url: https://www.qbitai.com/2026/11/513865.html
+            - generic:
+              - heading "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场" [level=3]
+        - link [ref=e275] [cursor=pointer]:
+          - /url: https://www.qbitai.com/2026/11/513227.html
+          - heading "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑" [level=3] [ref=e277]
+        - generic:
+          - link "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”":
+            - /url: https://www.qbitai.com/2026/11/513075.html
+            - generic:
+              - heading "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”" [level=3]
+        - generic:
+          - link "AI游戏狂飙后，我在武汉看到了游戏工业新的方向":
+            - /url: https://www.qbitai.com/2026/12/514008.html
+            - generic:
+              - heading "AI游戏狂飙后，我在武汉看到了游戏工业新的方向" [level=3]
+      - generic [ref=e38]:
+        - button "Go to slide 1" [ref=e39] [cursor=pointer]
+        - button "Go to slide 2" [ref=e40] [cursor=pointer]
+        - button "Go to slide 3" [ref=e41] [cursor=pointer]
+        - button "Go to slide 4" [ref=e42] [cursor=pointer]
+      - button "Next slide" [ref=e43] [cursor=pointer]
+      - button "Previous slide" [ref=e44] [cursor=pointer]
+    - link [ref=e46] [cursor=pointer]:
+      - /url: https://www.qbitai.com/2026/11/511779.html
+      - heading "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍" [level=4] [ref=e47]
+  - generic [ref=e49]:
+    - generic [ref=e51]:
+      - generic [ref=e52]:
+        - generic [ref=e53]:
+          - link:
+            - /url: https://www.qbitai.com/2026/12/514127.html
+        - generic [ref=e54]:
+          - heading [level=4] [ref=e55]:
+            - link "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者" [ref=e56] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/12/514127.html
+          - generic [ref=e57]:
+            - link "量子位" [ref=e59] [cursor=pointer]:
+              - /url: /?author=19
+            - text: 刚刚
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - link:
+            - /url: https://www.qbitai.com/2026/12/514115.html
+        - generic [ref=e62]:
+          - heading [level=4] [ref=e63]:
+            - link "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证" [ref=e64] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/12/514115.html
+          - generic [ref=e65]:
+            - link "梦晨" [ref=e67] [cursor=pointer]:
+              - /url: /?author=32
+            - text: 1小时前
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - link:
+            - /url: https://www.qbitai.com/2026/12/514071.html
+        - generic [ref=e70]:
+          - heading [level=4] [ref=e71]:
+            - link "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发" [ref=e72] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/12/514071.html
+          - generic [ref=e73]:
+            - link "邓思邈" [ref=e75] [cursor=pointer]:
+              - /url: /?author=50
+            - text: 1小时前
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - link:
+            - /url: https://www.qbitai.com/2026/12/514038.html
+        - generic [ref=e78]:
+          - heading [level=4] [ref=e79]:
+            - link "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…" [ref=e80] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/12/514038.html
+          - generic [ref=e81]:
+            - link "梦瑶" [ref=e83] [cursor=pointer]:
+              - /url: /?author=47854
+            - text: 4小时前
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513962.html
+        - generic [ref=e86]:
+          - heading [level=4] [ref=e87]:
+            - link "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕" [ref=e88] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513962.html
+          - generic [ref=e89]:
+            - link "量子位" [ref=e91] [cursor=pointer]:
+              - /url: /?author=19
+            - text: 14小时前
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513919.html
+        - generic [ref=e94]:
+          - heading [level=4] [ref=e95]:
+            - link "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时" [ref=e96] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513919.html
+          - generic [ref=e97]:
+            - link "听雨" [ref=e99] [cursor=pointer]:
+              - /url: /?author=47859
+            - text: 20小时前
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513915.html
+        - generic [ref=e102]:
+          - heading [level=4] [ref=e103]:
+            - link "百川智能携手国家超算济南中心助力山东医疗健康数智化升级" [ref=e104] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513915.html
+          - generic [ref=e105]:
+            - link "量子位" [ref=e107] [cursor=pointer]:
+              - /url: /?author=19
+            - text: 20小时前
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513878.html
+        - generic [ref=e110]:
+          - heading [level=4] [ref=e111]:
+            - link "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径" [ref=e112] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513878.html
+          - generic [ref=e113]:
+            - link "量子位" [ref=e115] [cursor=pointer]:
+              - /url: /?author=19
+            - text: 21小时前
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513872.html
+        - generic [ref=e118]:
+          - heading [level=4] [ref=e119]:
+            - link "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座" [ref=e120] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513872.html
+          - generic [ref=e121]:
+            - link "量子位" [ref=e123] [cursor=pointer]:
+              - /url: /?author=19
+            - text: 22小时前
+      - generic [ref=e124]:
+        - generic [ref=e125]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513838.html
+        - generic [ref=e126]:
+          - heading [level=4] [ref=e127]:
+            - link "马斯克围观“Claude攻破RSA”，反转了" [ref=e128] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513838.html
+          - generic [ref=e129]:
+            - link "henry" [ref=e131] [cursor=pointer]:
+              - /url: /?author=47850
+            - text: 22小时前
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513824.html
+        - generic [ref=e134]:
+          - heading [level=4] [ref=e135]:
+            - link "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果" [ref=e136] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513824.html
+          - generic [ref=e137]:
+            - link "鱼羊" [ref=e139] [cursor=pointer]:
+              - /url: /?author=16
+            - text: 昨天 11:49
+      - generic [ref=e140]:
+        - generic [ref=e141]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513820.html
+        - generic [ref=e142]:
+          - heading [level=4] [ref=e143]:
+            - link "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope" [ref=e144] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513820.html
+          - generic [ref=e145]:
+            - link "量子位" [ref=e147] [cursor=pointer]:
+              - /url: /?author=19
+            - text: 昨天 11:41
+      - generic [ref=e148]:
+        - generic [ref=e149]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513789.html
+        - generic [ref=e150]:
+          - heading [level=4] [ref=e151]:
+            - link "3年20倍，自动驾驶卡车开始收「复利」" [ref=e152] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513789.html
+          - generic [ref=e153]:
+            - link "贾浩楠" [ref=e155] [cursor=pointer]:
+              - /url: /?author=23
+            - text: 昨天 08:41
+      - generic [ref=e156]:
+        - generic [ref=e157]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513767.html
+        - generic [ref=e158]:
+          - heading [level=4] [ref=e159]:
+            - link "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”" [ref=e160] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513767.html
+          - generic [ref=e161]:
+            - link "Jay" [ref=e163] [cursor=pointer]:
+              - /url: /?author=47853
+            - text: 前天 22:27
+      - generic [ref=e164]:
+        - generic [ref=e165]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513753.html
+        - generic [ref=e166]:
+          - heading [level=4] [ref=e167]:
+            - link "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力" [ref=e168] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513753.html
+          - generic [ref=e169]:
+            - link "Jay" [ref=e171] [cursor=pointer]:
+              - /url: /?author=47853
+            - text: 前天 22:27
+      - generic [ref=e172]:
+        - generic [ref=e173]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513721.html
+        - generic [ref=e174]:
+          - heading [level=4] [ref=e175]:
+            - link "腾讯AI赛马：WorkBuddy已立" [ref=e176] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513721.html
+          - generic [ref=e177]:
+            - link "林方舟" [ref=e179] [cursor=pointer]:
+              - /url: /?author=47860
+            - text: 前天 14:48
+      - generic [ref=e180]:
+        - generic [ref=e181]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513695.html
+        - generic [ref=e182]:
+          - heading [level=4] [ref=e183]:
+            - link "“AI股神”167页内部信曝光：A社之外，皆为输家" [ref=e184] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513695.html
+          - generic [ref=e185]:
+            - link "林方舟" [ref=e187] [cursor=pointer]:
+              - /url: /?author=47860
+            - text: 前天 14:37
+      - generic [ref=e188]:
+        - generic [ref=e189]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513654.html
+        - generic [ref=e190]:
+          - heading [level=4] [ref=e191]:
+            - link "机器人也有“三折叠”了！明年量产进家庭" [ref=e192] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513654.html
+          - generic [ref=e193]:
+            - link "林方舟" [ref=e195] [cursor=pointer]:
+              - /url: /?author=47860
+            - text: 前天 12:53
+      - generic [ref=e196]:
+        - generic [ref=e197]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513642.html
+        - generic [ref=e198]:
+          - heading [level=4] [ref=e199]:
+            - link "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26" [ref=e200] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513642.html
+          - generic [ref=e201]:
+            - link "Jay" [ref=e203] [cursor=pointer]:
+              - /url: /?author=47853
+            - text: 前天 12:23
+      - generic [ref=e204]:
+        - generic [ref=e205]:
+          - link:
+            - /url: https://www.qbitai.com/2026/11/513627.html
+        - generic [ref=e206]:
+          - heading [level=4] [ref=e207]:
+            - link "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁" [ref=e208] [cursor=pointer]:
+              - /url: https://www.qbitai.com/2026/11/513627.html
+          - generic [ref=e209]:
+            - link "Jay" [ref=e211] [cursor=pointer]:
+              - /url: /?author=47853
+            - text: 前天 12:20
+      - link "加载更多" [ref=e213] [cursor=pointer]:
+        - /url: javascript:void(0);
+    - generic [ref=e215]:
+      - heading "热门文章" [level=3] [ref=e216]
+      - link "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一 2026-11-26" [ref=e218] [cursor=pointer]:
+        - /url: https://www.qbitai.com/2026/11/512916.html
+        - heading "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一" [level=4] [ref=e221]
+        - generic [ref=e222]: 2026-11-26
+      - link "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开 2026-11-28" [ref=e224] [cursor=pointer]:
+        - /url: https://www.qbitai.com/2026/11/513535.html
+        - heading "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开" [level=4] [ref=e227]
+        - generic [ref=e228]: 2026-11-28
+      - link "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑 2026-11-27" [ref=e230] [cursor=pointer]:
+        - /url: https://www.qbitai.com/2026/11/513227.html
+        - heading "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑" [level=4] [ref=e233]
+        - generic [ref=e234]: 2026-11-27
+      - link "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期 2026-11-24" [ref=e236] [cursor=pointer]:
+        - /url: https://www.qbitai.com/2026/11/512423.html
+        - heading "智谱刚刚发了GLM-5.4，全新架构的那种！网友直呼：超过预期" [level=4] [ref=e239]
+        - generic [ref=e240]: 2026-11-24
+      - link "腾讯AI赛马：WorkBuddy已立 2026-11-29" [ref=e242] [cursor=pointer]:
+        - /url: https://www.qbitai.com/2026/11/513721.html
+        - heading "腾讯AI赛马：WorkBuddy已立" [level=4] [ref=e245]
+        - generic [ref=e246]: 2026-11-29
+  - generic [ref=e248]:
+    - generic [ref=e249]:
+      - list [ref=e250]:
+        - listitem [ref=e251]:
+          - link "关于量子位|" [ref=e252] [cursor=pointer]:
+            - /url: /?page_id=99
+        - listitem [ref=e253]:
+          - link "加入我们|" [ref=e254] [cursor=pointer]:
+            - /url: /?page_id=101
+        - listitem [ref=e255]:
+          - link "寻求报道|" [ref=e256] [cursor=pointer]:
+            - /url: /?page_id=103
+        - listitem [ref=e257]:
+          - link "商务合作" [ref=e258] [cursor=pointer]:
+            - /url: /?page_id=105
+      - generic [ref=e259]:
+        - link [ref=e260] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link [ref=e263] [cursor=pointer]:
+          - /url: https://weibo.com/qbitai?is_all=1
+        - link [ref=e265] [cursor=pointer]:
+          - /url: https://www.zhihu.com/org/liang-zi-wei-48/activities
+        - link [ref=e267] [cursor=pointer]:
+          - /url: https://www.toutiao.com/c/user/53624121633/#mid=1556041376883713
+    - generic [ref=e269]:
+      - generic [ref=e270]:
+        - link [ref=e271] [cursor=pointer]:
+          - /url: "#"
+        - text: 追踪人工智能新趋势，报道科技行业新突破
+      - paragraph [ref=e273]:
+        - text: 量子位 QbitAI 版权所有©北京极客伙伴科技有限公司
+        - link "京ICP备17005886号-1" [ref=e274] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn/
