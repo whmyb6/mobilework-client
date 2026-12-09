@@ -257,11 +257,42 @@ class App:
     # ------------------------------------------------------------------
 
     def _set_window_icon(self, win) -> None:
-        """设置窗口图标（源码 / 打包 exe 都从程序目录读取 app_icon.ico）。"""
+        """设置窗口图标（标题栏 + 任务栏）。
+
+        iconbitmap 只影响标题栏小图标（需要 .ico）；
+        任务栏显示的是进程图标，需 iconphoto(默认图) 覆盖（需要 PNG/GIF）。
+        资源定位优先级：PyInstaller 解压目录（sys._MEIPASS）→ 程序根目录。
+        """
         try:
-            icon_path = os.path.join(ROOT, "app_icon.ico")
-            if os.path.isfile(icon_path):
-                win.iconbitmap(default=icon_path)
+            dirs: list[str] = []
+            meipass = getattr(sys, "_MEIPASS", "")
+            if meipass:
+                dirs.append(meipass)
+            dirs.append(ROOT)
+
+            ico_path = png_path = ""
+            for d in dirs:
+                if not ico_path and os.path.isfile(os.path.join(d, "app_icon.ico")):
+                    ico_path = os.path.join(d, "app_icon.ico")
+                # 任务栏优先用 32x32 小图（大图缩放模糊）
+                if not png_path:
+                    for png_name in ("app_icon_small.png", "app_icon.png"):
+                        if os.path.isfile(os.path.join(d, png_name)):
+                            png_path = os.path.join(d, png_name)
+                            break
+                if ico_path and png_path:
+                    break
+
+            if ico_path:
+                win.iconbitmap(default=ico_path)      # 标题栏
+            if png_path:
+                img = self.tk.PhotoImage(file=png_path)  # 任务栏
+                win.iconphoto(True, img)
+                if not hasattr(self, "_icon_refs"):
+                    self._icon_refs = []
+                self._icon_refs.append(img)           # 防 GC 图标消失
+            if not ico_path and not png_path:
+                self.bus.log("WARN", "未找到 app_icon，使用默认窗口图标。", "[UI]")
         except Exception:  # noqa: BLE001
             pass
 
@@ -393,6 +424,7 @@ class App:
         dlg.configure(bg="#1e1e24")
         dlg.transient(self.root)
         dlg.grab_set()
+        self._set_window_icon(dlg)
 
         # 当前版本概览
         info = ttk.Frame(dlg, padding=12)
@@ -2496,6 +2528,7 @@ class McpDialog:
         self.top.configure(bg="#1e1e24")
         self.top.transient(app.root)
         self.top.grab_set()
+        app._set_window_icon(self.top)
 
         frm = ttk.Frame(self.top, padding=12)
         frm.pack(fill="both", expand=True)
@@ -2662,6 +2695,7 @@ class ScheduleDialog:
         self.top.configure(bg="#1e1e24")
         self.top.transient(app.root)
         self.top.grab_set()
+        app._set_window_icon(self.top)
 
         frm = ttk.Frame(self.top, padding=12)
         frm.pack(fill="both", expand=True)
