@@ -13,16 +13,27 @@
 """
 
 #: 客户端版本号（语义化版本）
-__version__ = "1.2.0"
+__version__ = "1.2.1"
 
 #: 结构化版本信息：(major, minor, patch, stage)
-__version_info__ = (1, 2, 0, "stable")
+__version_info__ = (1, 2, 1, "stable")
 
 #: 版本发布日期
-RELEASE_DATE = "2026-12-08"
+RELEASE_DATE = "2026-12-09"
 
 #: 版本历史（最新在前）
 HISTORY = [
+    {
+        "version": "1.2.1",
+        "date": "2026-12-09",
+        "summary": "修复主界面图标与 exe 不一致：任务栏图标、打包资源定位、对话框图标",
+        "changes": [
+            "窗口图标双通道：iconbitmap 标题栏（.ico）+ iconphoto 任务栏（.png），主界面与 exe 图标一致",
+            "新增 app_icon_small.png（32x32）作为任务栏图标，避免大图缩放模糊",
+            "图标资源定位：PyInstaller _MEIPASS 解压目录优先，其次程序根目录（修复 exe 运行显示默认图标）",
+            "版本信息 / MCP 配置 / 定时任务三个对话框同步设置图标",
+        ],
+    },
     {
         "version": "1.2.0",
         "date": "2026-12-08",
